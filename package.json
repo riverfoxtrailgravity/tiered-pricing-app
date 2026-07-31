@@ -1,0 +1,43 @@
+{
+  "name": "tiered-pricing-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "remix build",
+    "dev": "remix dev",
+    "start": "remix-serve build/index.js",
+    "type-check": "tsc",
+    "test": "jest",
+    "generate": "shopify app generate graphql"
+  },
+  "dependencies": {
+    "@remix-run/node": "^2.8.0",
+    "@remix-run/react": "^2.8.0",
+    "@remix-run/serve": "^2.8.0",
+    "@shopify/remix-oxygen": "^3.0.0",
+    "@shopify/polaris": "^13.1.0",
+    "@shopify/polaris-icons": "^8.2.0",
+    "@shopify/app": "^3.50.0",
+    "@shopify/app-bridge-react": "^4.1.0",
+    "graphql": "^16.8.1",
+    "graphql-request": "^6.1.0",
+    "papaparse": "^5.4.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@remix-run/dev": "^2.8.0",
+    "@shopify/cli": "^3.62.0",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "typescript": "^5.3.2",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
